@@ -1,0 +1,29 @@
+Doppler scan summary: F12 (f12.sigmf-data)
+fc 3.40 GHz, fs 56 MS/s, ZC 401 x 8, repeat period 529 samples = 9.446429 us
+
+Captures scanned:                  58659 of 58659 (stride 1)
+Kept (all 8 ZC peaks):           58624 (99.9 %)
+Dropped, no burst (0 peaks):       1
+Dropped, 1-7 peaks:               0
+Dropped, >8 peaks (noise peaks):   1
+Dropped, 8 peaks off the 529-sample grid: 33
+Kept with UAV telemetry (v_r):     58128
+
+Mean time between ZC peaks
+  mean 9.446784 us, std 0.893 ns, min 9.443878 us, max 9.448980 us
+  in samples: mean 529.0199; exactly 529: 85.8 %
+Mean phase offset between ZC peaks
+  median +0.007499 rad, std 0.012519 rad
+Frequency offset (from the phase offset)
+  median +126.4 Hz, mean +141.8 Hz, std 210.9 Hz, robust std 122.9 Hz (1.4826 x MAD; std is inflated by weak captures)
+  5-95th pct -64.5 to +417.5 Hz
+Radial velocity (+ away from TX)
+  min -7.84, max +7.67, mean |v_r| 1.85 m/s
+TX-to-UAV distance
+  min 35.8, max 330.4, mean 173.1 m
+
+Versus radial velocity (58128 captures)
+  corr(mean_dt, v_r)        +0.0204
+  corr(freq_offset, v_r)    -0.0959
+  fit freq_offset = a*v_r + b:  a = -8.84 +/- 0.38 Hz/(m/s)  (Doppler theory -fc/c = -11.34),  b = +141.9 +/- 0.9 Hz (oscillator offset)
+  predicted change in mean_dt at |v_r| = 7.8 m/s: 1.4e-05 samples (resolution of a 8-peak mean: 1/7 sample)

@@ -1,0 +1,15 @@
+Residuals from the trend line: chi-squared vs. log-normal fit, both fitted the same way to the 160-bin histogram
+Data: All captures
+F11, F12: residuals from that flight's own trend line. All flights: pooled, from the combined trend line.
+misfit: weighted squared error of the histogram fit. X2: Pearson on bins common to both fits. below loc: captures below the fit's lower bound. Lower = closer in all four.
+
+panel                     std [mrad]  skewness  excess kurtosis  peak [per bin]  misfit  X2       KS D    below loc
+F11          data         14.28       +0.29     +10.32           1,482
+             chi-squared  9.15        +0.69     +0.71            1,419           1,772   86,647   0.0374  577
+             log-normal   9.33        +0.82     +1.21            1,439           1,636   57,375   0.0374  359
+F12          data         12.47       +0.17     +16.16           3,586
+             chi-squared  7.63        +0.61     +0.56            3,344           2,599   182,841  0.0217  648
+             log-normal   7.66        +0.65     +0.76            3,387           2,441   85,606   0.0213  583
+All flights  data         13.11       +0.24     +13.72           5,078
+             chi-squared  8.19        +0.67     +0.68            4,733           4,338   358,365  0.0277  1326
+             log-normal   8.30        +0.77     +1.08            4,801           3,955   182,626  0.0275  967

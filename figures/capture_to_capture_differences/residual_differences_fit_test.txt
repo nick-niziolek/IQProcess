@@ -1,0 +1,20 @@
+Change of the trend-line residual between captures 10 ms apart vs. fitted distributions (residual_differences_fit.png)
+Data: Captures at x.00 s and x.20 s of every second removed (1,772 captures); differences between captures 10 ms apart
+F11, F12: residuals from that flight's own trend line. All flights: pooled, from the combined trend line.
+All fits by maximum likelihood; K of the Gaussian mixture is fixed at 2. Parameters in mrad; mixture as weight N(mean, std).
+Tests at the 5 % level: Pearson X2 on the 160-bin histogram plus its two tails (bins merged to >= 5 expected), and Kolmogorov-Smirnov D with a parametric-bootstrap p (200 refitted samples).
+The tests assume independent values; consecutive differences share a capture, so they are not.
+
+panel        n       fit                      X2/dof   p(X2)    KS D    p(KS)  verdict                  parameters
+F11          27,934  normal                   167.24   0        0.0897  0.005  REJECTED                 mean -0.001, std 6.092
+                     Cauchy                   18.31    0        0.0414  0.005  REJECTED                 loc -0.018, scale 2.518
+                     Student t                1.98     2.9e-10  0.0036  0.33   REJECTED (Pearson only)  nu 2.61, loc -0.008, scale 3.431
+                     Gaussian mixture, K = 2  3.46     8.7e-37  0.0126  0.005  REJECTED                 82.6 % N(-0.00, 3.57) + 17.4 % N(+0.01, 12.35)
+F12          55,782  normal                   415.26   0        0.0576  0.005  REJECTED                 mean -0.004, std 4.442
+                     Cauchy                   59.80    0        0.0570  0.005  REJECTED                 loc -0.020, scale 2.140
+                     Student t                7.26     4e-103   0.0066  0.005  REJECTED                 nu 3.89, loc -0.002, scale 3.049
+                     Gaussian mixture, K = 2  4.39     5.4e-52  0.0103  0.005  REJECTED                 93.7 % N(+0.01, 3.40) + 6.28 % N(-0.27, 11.90)
+All flights  83,716  normal                   1070.42  0        0.0744  0.005  REJECTED                 mean -0.003, std 5.053
+                     Cauchy                   73.36    0        0.0509  0.005  REJECTED                 loc -0.020, scale 2.255
+                     Student t                5.01     1.9e-72  0.0047  0.005  REJECTED                 nu 3.17, loc -0.004, scale 3.137
+                     Gaussian mixture, K = 2  5.80     6.7e-94  0.0103  0.005  REJECTED                 89.9 % N(+0.01, 3.45) + 10.1 % N(-0.10, 12.12)

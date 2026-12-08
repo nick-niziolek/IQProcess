@@ -1,0 +1,10 @@
+Residuals from the trend line vs. a shifted log-normal fitted to their 160-bin histogram (phase_fit_residuals_lognorm.png)
+Data: All captures
+F11, F12: residuals from that flight's own trend line. All flights: pooled, from the combined trend line.
+Tests at the 5 % level: Pearson X2 on the 160-bin histogram plus its two tails (bins merged to >= 5 expected), and Kolmogorov-Smirnov D with a parametric-bootstrap p (200 refitted samples).
+below loc: captures below the fit's lower bound, where its density is zero.
+
+panel        n       sigma  loc [mrad]  scale [mrad]  X2/dof   p(X2)  KS D    p(KS)  verdict   below loc
+F11          29,165  0.261  -34.582     33.904        2318.03  0      0.0374  0.005  REJECTED  359
+F12          58,128  0.212  -35.726     35.007        2379.02  0      0.0213  0.005  REJECTED  583
+All flights  87,293  0.248  -32.613     31.896        9554.53  0      0.0275  0.005  REJECTED  967

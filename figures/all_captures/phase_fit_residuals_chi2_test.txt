@@ -1,0 +1,10 @@
+Residuals from the trend line vs. a shifted chi-squared fitted to their 160-bin histogram (phase_fit_residuals_chi2.png)
+Data: All captures
+F11, F12: residuals from that flight's own trend line. All flights: pooled, from the combined trend line.
+Tests at the 5 % level: Pearson X2 on the 160-bin histogram plus its two tails (bins merged to >= 5 expected), and Kolmogorov-Smirnov D with a parametric-bootstrap p (200 refitted samples).
+below loc: captures below the fit's lower bound, where its density is zero.
+
+panel        n       k       loc [mrad]  scale [mrad]  X2/dof   p(X2)  KS D    p(KS)  verdict   below loc
+F11          29,165  16.850  -26.105     1.576         1547.27  0      0.0374  0.005  REJECTED  577
+F12          58,128  21.598  -24.988     1.161         3656.82  0      0.0217  0.005  REJECTED  648
+All flights  87,293  17.728  -24.119     1.375         6515.72  0      0.0277  0.005  REJECTED  1326

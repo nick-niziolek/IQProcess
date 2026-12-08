@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+
+# Raw SigMF recordings (7-13 GB per flight): not part of the repository
+data/

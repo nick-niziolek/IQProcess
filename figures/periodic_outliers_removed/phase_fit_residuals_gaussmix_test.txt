@@ -1,0 +1,10 @@
+Residuals from the trend line vs. a Gaussian mixture fitted by maximum likelihood (phase_fit_residuals_gaussmix.png)
+Data: Captures at x.00 s and x.20 s of every second removed (1,772 captures)
+F11, F12: residuals from that flight's own trend line. All flights: pooled, from the combined trend line.
+Tests at the 5 % level: Pearson X2 on the 160-bin histogram plus its two tails (bins merged to >= 5 expected), and Kolmogorov-Smirnov D with a parametric-bootstrap p (200 refitted samples).
+K: number of components, fixed at 2. Components: weight N(mean, std) in mrad.
+
+panel        n       K  X2/dof  p(X2)     KS D    p(KS)  verdict       components
+F11          28,584  2  7.49    2.1e-124  0.0157  0.005  REJECTED      66.8 % N(-1.90, 6.58) + 33.2 % N(+3.83, 15.22)
+F12          56,965  2  1.12    0.2       0.0020  0.57   not rejected  53.9 % N(-2.59, 4.85) + 46.1 % N(+3.02, 9.78)
+All flights  85,549  2  15.75   8.7e-295  0.0076  0.005  REJECTED      59.6 % N(-2.31, 5.36) + 40.4 % N(+3.41, 11.78)

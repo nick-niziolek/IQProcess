@@ -1,0 +1,14 @@
+Correlation between the UAV radial velocity and the phase step between ZC repeats
+Data: Captures at x.00 s and x.20 s of every second removed (1,772 captures)
+signed: v_r vs. phase step (phase_vs_velocity_correlation.png). magnitude: |v_r| vs. |phase step - fitted offset| (phase_vs_velocity_magnitude.png). All flights: pooled.
+r: Pearson correlation. slope: least-squares trend line in mrad/(m/s); Doppler theory -0.6731 (signed).
+p(indep.): t-test of r = 0 taking every capture as independent; too small, because neighbouring captures are correlated.
+95 % intervals and p(block): block bootstrap, 2000 resamples of 20 s blocks of flight time. significant: the 95 % interval of r excludes 0.
+
+panel                   n       r        r 95 %            p(indep.)  p(block)  significant  slope    slope 95 %
+F11          signed     28,584  -0.2290  -0.310 .. -0.133  0          2.5e-07   yes          -0.6967  -0.855 .. -0.503
+F12          signed     56,965  -0.1470  -0.247 .. -0.025  1.9e-272   0.0095    yes          -0.5217  -0.831 .. -0.096
+All flights  signed     85,549  -0.1884  -0.252 .. -0.113  0          6.2e-08   yes          -0.6183  -0.793 .. -0.393
+F11          magnitude  28,584  +0.1473  +0.036 .. +0.237  2.3e-138   0.0039    yes          +0.4958  +0.109 .. +0.891
+F12          magnitude  56,965  +0.0309  -0.013 .. +0.075  1.8e-13    0.16      no           +0.1197  -0.051 .. +0.290
+All flights  magnitude  85,549  +0.1259  +0.034 .. +0.202  4.1e-299   0.0035    yes          +0.4405  +0.117 .. +0.753

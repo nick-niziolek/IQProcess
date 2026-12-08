@@ -1,0 +1,10 @@
+Autocorrelation of the residuals from the trend line over flight time
+Data: All captures
+F11, F12: residuals from that flight's own trend line. All flights: pooled, from the combined trend line.
+r(k): correlation between the residuals of captures k apart (1 capture = 10 ms; pairs with a missing capture left out).
+bound: a series that is uncorrelated in time has |r(k)| below it 95 % of the time. 1/e lag: first k with r(k) < 1/e = 0.368.
+
+panel        captures  r(1)    r(2)    r(5)    r(10)   r(20)   r(50)   r(100)  bound  1/e lag [captures]  correlated in time
+F11          29,165    +0.460  +0.451  +0.417  +0.360  +0.040  +0.024  +0.400  0.011  9 (90 ms)           yes
+F12          58,128    +0.353  +0.345  +0.327  +0.275  -0.086  +0.092  +0.614  0.008  1 (10 ms)           yes
+All flights  87,293    +0.396  +0.388  +0.363  +0.309  -0.035  +0.066  +0.530  0.007  4 (40 ms)           yes
